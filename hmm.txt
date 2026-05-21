@@ -1,0 +1,5 @@
+hardware implants
+web to rce (whitebox), ps check ctf code repos
+wireless sniffing
+attack path mapping
+pwning build envs
